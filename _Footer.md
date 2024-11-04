@@ -1,1 +1,1 @@
-Check out the articles I've written from the pages on the right.
+Check out the articles I've written from the pages to the right.
